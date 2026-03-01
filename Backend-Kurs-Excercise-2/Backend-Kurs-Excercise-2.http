@@ -1,0 +1,50 @@
+@Backend_Kurs_Excercise_2_HostAddress = http://localhost:5007
+
+### Get all students
+GET {{Backend_Kurs_Excercise_2_HostAddress}}/students
+Accept: application/json
+
+###
+
+### Get student by ID
+GET {{Backend_Kurs_Excercise_2_HostAddress}}/students/1
+Accept: application/json
+
+###
+
+### Create a new student
+POST {{Backend_Kurs_Excercise_2_HostAddress}}/students
+Content-Type: application/json
+
+{
+  "name": "The One Who Knocks",
+  "age": 51
+}
+
+###
+
+### Delete a student by ID
+DELETE {{Backend_Kurs_Excercise_2_HostAddress}}/students/1
+
+###
+
+### Update a student by ID
+PUT {{Backend_Kurs_Excercise_2_HostAddress}}/students/1
+Content-Type: application/json
+
+{
+  "name": "The One Who Flocks",
+  "age": 30
+}
+
+###
+
+### Update only the name of a student by ID
+PATCH {{Backend_Kurs_Excercise_2_HostAddress}}/students/1
+Content-Type: application/json
+
+{
+  "name": "TheOneWhoRocks"
+}
+
+###
